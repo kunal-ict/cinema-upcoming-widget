@@ -1,0 +1,497 @@
+{
+  "updated_at": "2026-12-29",
+  "next_overall": {
+    "title": "Mysaa",
+    "type": "Movie",
+    "date": "2027-01-01",
+    "tmdb_id": "1504630",
+    "poster": "https://image.tmdb.org/t/p/original/rJa7VbffwJcGatv7bFISTlma5FQ.jpg",
+    "file": "Mysaa Movie 1504630"
+  },
+  "next_movie": {
+    "title": "Mysaa",
+    "type": "Movie",
+    "date": "2027-01-01",
+    "tmdb_id": "1504630",
+    "poster": "https://image.tmdb.org/t/p/original/rJa7VbffwJcGatv7bFISTlma5FQ.jpg",
+    "file": "Mysaa Movie 1504630"
+  },
+  "next_show": {
+    "title": "The Twin",
+    "type": "Show",
+    "date": "2027-01-01",
+    "tmdb_id": "249037",
+    "poster": "https://image.tmdb.org/t/p/original/3CLcxocShDRiUk2X2HXzjLd7XYF.jpg",
+    "file": "The Twin Show 249037"
+  },
+  "movies": [
+    {
+      "title": "Mysaa",
+      "type": "Movie",
+      "date": "2027-01-01",
+      "tmdb_id": "1504630",
+      "poster": "https://image.tmdb.org/t/p/original/rJa7VbffwJcGatv7bFISTlma5FQ.jpg",
+      "file": "Mysaa Movie 1504630"
+    },
+    {
+      "title": "Mahakāli",
+      "type": "Movie",
+      "date": "2027-01-08",
+      "tmdb_id": "1370456",
+      "poster": "https://image.tmdb.org/t/p/original/mdhA07y3oAROaJ46Bwt0fi5XGFJ.jpg",
+      "file": "Mahakāli Movie 1370456"
+    },
+    {
+      "title": "Lords of War",
+      "type": "Movie",
+      "date": "2027-01-13",
+      "tmdb_id": "1124006",
+      "poster": "https://image.tmdb.org/t/p/original/4hcXS1P9oZtchKgRfAOjDA2MyP1.jpg",
+      "file": "Lords of War Movie 1124006"
+    },
+    {
+      "title": "The Beekeeper 2",
+      "type": "Movie",
+      "date": "2027-01-13",
+      "tmdb_id": "1440769",
+      "poster": "https://image.tmdb.org/t/p/original/xlutnD8qZkrZmaDVyzIRCJlrUPp.jpg",
+      "file": "The Beekeeper 2 Movie 1440769"
+    },
+    {
+      "title": "River",
+      "type": "Movie",
+      "date": "2027-01-14",
+      "tmdb_id": "1520592",
+      "poster": "https://image.tmdb.org/t/p/original/xe9V5utoUjyb92g5eBWbro1MSKd.jpg",
+      "file": "River Movie 1520592"
+    },
+    {
+      "title": "The Take",
+      "type": "Movie",
+      "date": "2027-01-15",
+      "tmdb_id": "701244",
+      "poster": "https://image.tmdb.org/t/p/original/vxmYx1ehoLIf6E8KiY3xlXTezce.jpg",
+      "file": "The Take Movie 701244"
+    },
+    {
+      "title": "Love & War",
+      "type": "Movie",
+      "date": "2027-01-21",
+      "tmdb_id": "1235057",
+      "poster": "https://image.tmdb.org/t/p/original/eNNsYveQyZduWb37KG8WMOlaVgJ.jpg",
+      "file": "Love & War Movie 1235057"
+    },
+    {
+      "title": "Imposters",
+      "type": "Movie",
+      "date": "2027-01-22",
+      "tmdb_id": "1439881",
+      "poster": "https://image.tmdb.org/t/p/original/hELYsbzIFP5ECm0RXxMrcz2ZcIc.jpg",
+      "file": "Imposters Movie 1439881"
+    },
+    {
+      "title": "Drag",
+      "type": "Movie",
+      "date": "2027-01-29",
+      "tmdb_id": "1451238",
+      "poster": "https://image.tmdb.org/t/p/original/38jCspfdHx1VbJmMQc2NhOPibyo.jpg",
+      "file": "Drag Movie 1451238"
+    },
+    {
+      "title": "Remain",
+      "type": "Movie",
+      "date": "2027-02-03",
+      "tmdb_id": "1425859",
+      "poster": "https://image.tmdb.org/t/p/original/5hPNq5h2y8Ux6nPBRMEwZ8npVTp.jpg",
+      "file": "Remain Movie 1425859"
+    },
+    {
+      "title": "Wife & Dog",
+      "type": "Movie",
+      "date": "2027-02-11",
+      "tmdb_id": "1290000",
+      "poster": "https://image.tmdb.org/t/p/original/aRgu6xEsq3T7LcX0t0NzV6O5eYZ.jpg",
+      "file": "Wife & Dog Movie 1290000"
+    },
+    {
+      "title": "Godzilla x Kong: Supernova",
+      "type": "Movie",
+      "date": "2027-03-24",
+      "tmdb_id": "1288438",
+      "poster": "https://image.tmdb.org/t/p/original/te3tfcwTadbDU3sCo72fBbOgbtH.jpg",
+      "file": "Godzilla x Kong Supernova Movie 1288438"
+    },
+    {
+      "title": "Day Drinker",
+      "type": "Movie",
+      "date": "2027-03-25",
+      "tmdb_id": "1266643",
+      "poster": "https://image.tmdb.org/t/p/original/avqXV3ZlyF5G0YaWjDWqipIyPVI.jpg",
+      "file": "Day Drinker Movie 1266643"
+    },
+    {
+      "title": "Road House 2",
+      "type": "Movie",
+      "date": "2027-03-31",
+      "tmdb_id": "1290379",
+      "poster": "https://image.tmdb.org/t/p/original/9De4Y41RcC4xMrqj5u86CQInSCz.jpg",
+      "file": "Road House 2 Movie 1290379"
+    },
+    {
+      "title": "Panic Carefully",
+      "type": "Movie",
+      "date": "2027-04-07",
+      "tmdb_id": "1397972",
+      "poster": "https://image.tmdb.org/t/p/original/lDUakE6o8tIjWfuu7QkqGGZNBi4.jpg",
+      "file": "Panic Carefully Movie 1397972"
+    },
+    {
+      "title": "How to Train Your Dragon 2",
+      "type": "Movie",
+      "date": "2027-05-20",
+      "tmdb_id": "1458319",
+      "poster": "https://image.tmdb.org/t/p/original/cCWu39xB8P5SFRCaCxgkzmxy9jE.jpg",
+      "file": "How to Train Your Dragon 2 Movie 1458319"
+    },
+    {
+      "title": "Star Wars: Starfighter",
+      "type": "Movie",
+      "date": "2027-05-26",
+      "tmdb_id": "1417668",
+      "poster": "https://image.tmdb.org/t/p/original/rUK3Q0MvGoUHmqh2ARsmyEWJGZZ.jpg",
+      "file": "Star Wars Starfighter Movie 1417668"
+    },
+    {
+      "title": "Dragon",
+      "type": "Movie",
+      "date": "2027-06-10",
+      "tmdb_id": "645708",
+      "poster": "https://image.tmdb.org/t/p/original/qKQEdXj8OFqMjj000RmlU7qQHWR.jpg",
+      "file": "Dragon Movie 645708"
+    },
+    {
+      "title": "Avengers: Secret Wars",
+      "type": "Movie",
+      "date": "2027-12-15",
+      "tmdb_id": "1003598",
+      "poster": "https://image.tmdb.org/t/p/original/f0YBuh4hyiAheXhh4JnJWoKi9g5.jpg",
+      "file": "Avengers Secret Wars Movie 1003598"
+    }
+  ],
+  "shows": [
+    {
+      "title": "The Twin",
+      "type": "Show",
+      "date": "2027-01-01",
+      "tmdb_id": "249037",
+      "poster": "https://image.tmdb.org/t/p/original/3CLcxocShDRiUk2X2HXzjLd7XYF.jpg",
+      "file": "The Twin Show 249037"
+    },
+    {
+      "title": "Pushpak Vimaan",
+      "type": "Show",
+      "date": "2027-01-06",
+      "tmdb_id": "342003",
+      "poster": "https://image.tmdb.org/t/p/original/boyYEg19UCEvBnrVcLwrrHJuBpT.jpg",
+      "file": "Pushpak Vimaan Show 342003"
+    },
+    {
+      "title": "The Rookie",
+      "type": "Show",
+      "date": "2027-01-06",
+      "tmdb_id": "79744",
+      "poster": "https://image.tmdb.org/t/p/original/70kTz0OmjjZe7zHvIDrq2iKW7PJ.jpg",
+      "file": "The Rookie Show 79744"
+    },
+    {
+      "title": "The Wanted Man",
+      "type": "Show",
+      "date": "2027-01-06",
+      "tmdb_id": "290825",
+      "poster": "https://image.tmdb.org/t/p/original/ag6ubP0UPEFMGsPdRasu4r1O0dT.jpg",
+      "file": "The Wanted Man Show 290825"
+    },
+    {
+      "title": "Criminal",
+      "type": "Show",
+      "date": "2027-01-13",
+      "tmdb_id": "243214",
+      "poster": "https://image.tmdb.org/t/p/original/dsP6LG9tRl3Szgu32oOq23R5N6H.jpg",
+      "file": "Criminal Show 243214"
+    },
+    {
+      "title": "3 Body Problem",
+      "type": "Show",
+      "date": "2027-01-14",
+      "tmdb_id": "108545",
+      "poster": "https://image.tmdb.org/t/p/original/ykZ7hlShkdRQaL2aiieXdEMmrLb.jpg",
+      "file": "3 Body Problem Show 108545"
+    },
+    {
+      "title": "Scam 2010: The Subrata Roy Saga",
+      "type": "Show",
+      "date": "2027-01-15",
+      "tmdb_id": "254580",
+      "poster": "https://image.tmdb.org/t/p/original/41R5HsKlmbDFPylKZvvgzZqGLfF.jpg",
+      "file": "Scam 2010 The Subrata Roy Saga Show 254580"
+    },
+    {
+      "title": "Neuromancer",
+      "type": "Show",
+      "date": "2027-01-21",
+      "tmdb_id": "215528",
+      "poster": "https://image.tmdb.org/t/p/original/iqgZcf5g0KfyAXqyANNun9k2Asg.jpg",
+      "file": "Neuromancer Show 215528"
+    },
+    {
+      "title": "The Day of the Jackal",
+      "type": "Show",
+      "date": "2027-03-01",
+      "tmdb_id": "222766",
+      "poster": "https://image.tmdb.org/t/p/original/tYLecM3WSEjlkKhkGiH5G68Dprm.jpg",
+      "file": "The Day of the Jackal Show 222766"
+    },
+    {
+      "title": "Paradise",
+      "type": "Show",
+      "date": "2027-04-26",
+      "tmdb_id": "245927",
+      "poster": "https://image.tmdb.org/t/p/original/l8RqfhqEk04W5sSOjQ9zeWU1DyM.jpg",
+      "file": "Paradise Show 245927"
+    }
+  ],
+  "all": [
+    {
+      "title": "Mysaa",
+      "type": "Movie",
+      "date": "2027-01-01",
+      "tmdb_id": "1504630",
+      "poster": "https://image.tmdb.org/t/p/original/rJa7VbffwJcGatv7bFISTlma5FQ.jpg",
+      "file": "Mysaa Movie 1504630"
+    },
+    {
+      "title": "The Twin",
+      "type": "Show",
+      "date": "2027-01-01",
+      "tmdb_id": "249037",
+      "poster": "https://image.tmdb.org/t/p/original/3CLcxocShDRiUk2X2HXzjLd7XYF.jpg",
+      "file": "The Twin Show 249037"
+    },
+    {
+      "title": "Pushpak Vimaan",
+      "type": "Show",
+      "date": "2027-01-06",
+      "tmdb_id": "342003",
+      "poster": "https://image.tmdb.org/t/p/original/boyYEg19UCEvBnrVcLwrrHJuBpT.jpg",
+      "file": "Pushpak Vimaan Show 342003"
+    },
+    {
+      "title": "The Rookie",
+      "type": "Show",
+      "date": "2027-01-06",
+      "tmdb_id": "79744",
+      "poster": "https://image.tmdb.org/t/p/original/70kTz0OmjjZe7zHvIDrq2iKW7PJ.jpg",
+      "file": "The Rookie Show 79744"
+    },
+    {
+      "title": "The Wanted Man",
+      "type": "Show",
+      "date": "2027-01-06",
+      "tmdb_id": "290825",
+      "poster": "https://image.tmdb.org/t/p/original/ag6ubP0UPEFMGsPdRasu4r1O0dT.jpg",
+      "file": "The Wanted Man Show 290825"
+    },
+    {
+      "title": "Mahakāli",
+      "type": "Movie",
+      "date": "2027-01-08",
+      "tmdb_id": "1370456",
+      "poster": "https://image.tmdb.org/t/p/original/mdhA07y3oAROaJ46Bwt0fi5XGFJ.jpg",
+      "file": "Mahakāli Movie 1370456"
+    },
+    {
+      "title": "Criminal",
+      "type": "Show",
+      "date": "2027-01-13",
+      "tmdb_id": "243214",
+      "poster": "https://image.tmdb.org/t/p/original/dsP6LG9tRl3Szgu32oOq23R5N6H.jpg",
+      "file": "Criminal Show 243214"
+    },
+    {
+      "title": "Lords of War",
+      "type": "Movie",
+      "date": "2027-01-13",
+      "tmdb_id": "1124006",
+      "poster": "https://image.tmdb.org/t/p/original/4hcXS1P9oZtchKgRfAOjDA2MyP1.jpg",
+      "file": "Lords of War Movie 1124006"
+    },
+    {
+      "title": "The Beekeeper 2",
+      "type": "Movie",
+      "date": "2027-01-13",
+      "tmdb_id": "1440769",
+      "poster": "https://image.tmdb.org/t/p/original/xlutnD8qZkrZmaDVyzIRCJlrUPp.jpg",
+      "file": "The Beekeeper 2 Movie 1440769"
+    },
+    {
+      "title": "3 Body Problem",
+      "type": "Show",
+      "date": "2027-01-14",
+      "tmdb_id": "108545",
+      "poster": "https://image.tmdb.org/t/p/original/ykZ7hlShkdRQaL2aiieXdEMmrLb.jpg",
+      "file": "3 Body Problem Show 108545"
+    },
+    {
+      "title": "River",
+      "type": "Movie",
+      "date": "2027-01-14",
+      "tmdb_id": "1520592",
+      "poster": "https://image.tmdb.org/t/p/original/xe9V5utoUjyb92g5eBWbro1MSKd.jpg",
+      "file": "River Movie 1520592"
+    },
+    {
+      "title": "Scam 2010: The Subrata Roy Saga",
+      "type": "Show",
+      "date": "2027-01-15",
+      "tmdb_id": "254580",
+      "poster": "https://image.tmdb.org/t/p/original/41R5HsKlmbDFPylKZvvgzZqGLfF.jpg",
+      "file": "Scam 2010 The Subrata Roy Saga Show 254580"
+    },
+    {
+      "title": "The Take",
+      "type": "Movie",
+      "date": "2027-01-15",
+      "tmdb_id": "701244",
+      "poster": "https://image.tmdb.org/t/p/original/vxmYx1ehoLIf6E8KiY3xlXTezce.jpg",
+      "file": "The Take Movie 701244"
+    },
+    {
+      "title": "Love & War",
+      "type": "Movie",
+      "date": "2027-01-21",
+      "tmdb_id": "1235057",
+      "poster": "https://image.tmdb.org/t/p/original/eNNsYveQyZduWb37KG8WMOlaVgJ.jpg",
+      "file": "Love & War Movie 1235057"
+    },
+    {
+      "title": "Neuromancer",
+      "type": "Show",
+      "date": "2027-01-21",
+      "tmdb_id": "215528",
+      "poster": "https://image.tmdb.org/t/p/original/iqgZcf5g0KfyAXqyANNun9k2Asg.jpg",
+      "file": "Neuromancer Show 215528"
+    },
+    {
+      "title": "Imposters",
+      "type": "Movie",
+      "date": "2027-01-22",
+      "tmdb_id": "1439881",
+      "poster": "https://image.tmdb.org/t/p/original/hELYsbzIFP5ECm0RXxMrcz2ZcIc.jpg",
+      "file": "Imposters Movie 1439881"
+    },
+    {
+      "title": "Drag",
+      "type": "Movie",
+      "date": "2027-01-29",
+      "tmdb_id": "1451238",
+      "poster": "https://image.tmdb.org/t/p/original/38jCspfdHx1VbJmMQc2NhOPibyo.jpg",
+      "file": "Drag Movie 1451238"
+    },
+    {
+      "title": "Remain",
+      "type": "Movie",
+      "date": "2027-02-03",
+      "tmdb_id": "1425859",
+      "poster": "https://image.tmdb.org/t/p/original/5hPNq5h2y8Ux6nPBRMEwZ8npVTp.jpg",
+      "file": "Remain Movie 1425859"
+    },
+    {
+      "title": "Wife & Dog",
+      "type": "Movie",
+      "date": "2027-02-11",
+      "tmdb_id": "1290000",
+      "poster": "https://image.tmdb.org/t/p/original/aRgu6xEsq3T7LcX0t0NzV6O5eYZ.jpg",
+      "file": "Wife & Dog Movie 1290000"
+    },
+    {
+      "title": "The Day of the Jackal",
+      "type": "Show",
+      "date": "2027-03-01",
+      "tmdb_id": "222766",
+      "poster": "https://image.tmdb.org/t/p/original/tYLecM3WSEjlkKhkGiH5G68Dprm.jpg",
+      "file": "The Day of the Jackal Show 222766"
+    },
+    {
+      "title": "Godzilla x Kong: Supernova",
+      "type": "Movie",
+      "date": "2027-03-24",
+      "tmdb_id": "1288438",
+      "poster": "https://image.tmdb.org/t/p/original/te3tfcwTadbDU3sCo72fBbOgbtH.jpg",
+      "file": "Godzilla x Kong Supernova Movie 1288438"
+    },
+    {
+      "title": "Day Drinker",
+      "type": "Movie",
+      "date": "2027-03-25",
+      "tmdb_id": "1266643",
+      "poster": "https://image.tmdb.org/t/p/original/avqXV3ZlyF5G0YaWjDWqipIyPVI.jpg",
+      "file": "Day Drinker Movie 1266643"
+    },
+    {
+      "title": "Road House 2",
+      "type": "Movie",
+      "date": "2027-03-31",
+      "tmdb_id": "1290379",
+      "poster": "https://image.tmdb.org/t/p/original/9De4Y41RcC4xMrqj5u86CQInSCz.jpg",
+      "file": "Road House 2 Movie 1290379"
+    },
+    {
+      "title": "Panic Carefully",
+      "type": "Movie",
+      "date": "2027-04-07",
+      "tmdb_id": "1397972",
+      "poster": "https://image.tmdb.org/t/p/original/lDUakE6o8tIjWfuu7QkqGGZNBi4.jpg",
+      "file": "Panic Carefully Movie 1397972"
+    },
+    {
+      "title": "Paradise",
+      "type": "Show",
+      "date": "2027-04-26",
+      "tmdb_id": "245927",
+      "poster": "https://image.tmdb.org/t/p/original/l8RqfhqEk04W5sSOjQ9zeWU1DyM.jpg",
+      "file": "Paradise Show 245927"
+    },
+    {
+      "title": "How to Train Your Dragon 2",
+      "type": "Movie",
+      "date": "2027-05-20",
+      "tmdb_id": "1458319",
+      "poster": "https://image.tmdb.org/t/p/original/cCWu39xB8P5SFRCaCxgkzmxy9jE.jpg",
+      "file": "How to Train Your Dragon 2 Movie 1458319"
+    },
+    {
+      "title": "Star Wars: Starfighter",
+      "type": "Movie",
+      "date": "2027-05-26",
+      "tmdb_id": "1417668",
+      "poster": "https://image.tmdb.org/t/p/original/rUK3Q0MvGoUHmqh2ARsmyEWJGZZ.jpg",
+      "file": "Star Wars Starfighter Movie 1417668"
+    },
+    {
+      "title": "Dragon",
+      "type": "Movie",
+      "date": "2027-06-10",
+      "tmdb_id": "645708",
+      "poster": "https://image.tmdb.org/t/p/original/qKQEdXj8OFqMjj000RmlU7qQHWR.jpg",
+      "file": "Dragon Movie 645708"
+    },
+    {
+      "title": "Avengers: Secret Wars",
+      "type": "Movie",
+      "date": "2027-12-15",
+      "tmdb_id": "1003598",
+      "poster": "https://image.tmdb.org/t/p/original/f0YBuh4hyiAheXhh4JnJWoKi9g5.jpg",
+      "file": "Avengers Secret Wars Movie 1003598"
+    }
+  ]
+}

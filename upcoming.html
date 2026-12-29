@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Upcoming Cinema</title>
+    <link rel="stylesheet" href="./upcoming.css" />
+</head>
+
+<body>
+    <div class="wrap">
+        <div class="header">
+            <div class="title-group">
+                <h1>Upcoming</h1>
+                <div class="meta" id="meta">Loading upcoming-widget.json...</div>
+            </div>
+            <div class="controls">
+                <button id="f-all" class="active" type="button">All</button>
+                <button id="f-movie" type="button">Movies</button>
+                <button id="f-show" type="button">Shows</button>
+                <button id="btn-refresh" type="button">Refresh</button>
+            </div>
+        </div>
+        <div class="list" id="list"></div>
+    </div>
+
+    <script>
+        const JSON_FILE = "./upcoming-widget.json";
+        let items = [];
+        let filter = "all";
+
+        const listEl = document.getElementById("list");
+        const metaEl = document.getElementById("meta");
+
+        function pickType(row) {
+            const raw = String(row.type ?? row.Type ?? row.media_type ?? "").toLowerCase();
+            if (raw.includes("show") || raw.includes("tv") || raw.includes("series")) return "show";
+            return "movie";
+        }
+
+        function pickTitle(row) {
+            return row.title ?? row.Title ?? row.name ?? row.Name ?? "Untitled";
+        }
+
+        function pickDate(row, type) {
+            const seasonDate =
+                row.new_season_date ??
+                row.next_season_date ??
+                row.season_release_date ??
+                row["New Season Date"] ??
+                row["Next Season Date"] ??
+                "";
+
+            const releaseDate =
+                row.release_date ??
+                row.Release_Date ??
+                row["Release Date"] ??
+                row.date ??
+                "";
+
+            if (type === "show" && String(seasonDate).trim() !== "") {
+                return String(seasonDate).trim();
+            }
+            return String(releaseDate || seasonDate || "TBA").trim();
+        }
+
+        function normalizeData(data) {
+            if (Array.isArray(data)) return data;
+            if (Array.isArray(data?.items)) return data.items;
+            if (Array.isArray(data?.upcoming)) return data.upcoming;
+            if (Array.isArray(data?.all)) return data.all;
+            if (Array.isArray(data?.results)) return data.results;
+            return [];
+        }
+
+        function render() {
+            const visible = items.filter((it) => filter === "all" || it.type === filter);
+
+            if (!visible.length) {
+                listEl.innerHTML = `<div class="state">No upcoming items found.</div>`;
+                return;
+            }
+
+            listEl.innerHTML = visible
+                .map(
+                    (it) => `
+          <div class="row">
+            <span class="badge ${it.type}">${it.type === "show" ? "Show" : "Movie"}</span>
+            <div class="name" title="${escapeHtml(it.title)}">${escapeHtml(it.title)}</div>
+            <div class="date">${escapeHtml(it.date)}</div>
+          </div>`
+                )
+                .join("");
+        }
+
+        function escapeHtml(str) {
+            return String(str)
+                .replace(/&/g, "&amp;")
+                .replace(/</g, "&lt;")
+                .replace(/>/g, "&gt;")
+                .replace(/"/g, "&quot;");
+        }
+
+        async function loadData() {
+            try {
+                const res = await fetch(`${JSON_FILE}?t=${Date.now()}`, { cache: "no-store" });
+                if (!res.ok) throw new Error(`HTTP ${res.status}`);
+                const raw = await res.json();
+
+                items = normalizeData(raw).map((row) => {
+                    const type = pickType(row);
+                    return {
+                        type,
+                        title: pickTitle(row),
+                        date: pickDate(row, type),
+                    };
+                });
+
+                const updated = raw?.updated_at ?? raw?.generated_at ?? new Date().toLocaleTimeString();
+                metaEl.textContent = `${items.length} items · Synced: ${updated}`;
+                render();
+            } catch (err) {
+                metaEl.textContent = "Failed to load upcoming-widget.json";
+                listEl.innerHTML = `<div class="state">Error: ${escapeHtml(err.message)}</div>`;
+            }
+        }
+
+        for (const [id, val] of [["f-all", "all"], ["f-movie", "movie"], ["f-show", "show"]]) {
+            document.getElementById(id).addEventListener("click", () => {
+                filter = val;
+                document.querySelectorAll(".controls button[id^='f-']").forEach((b) => b.classList.remove("active"));
+                document.getElementById(id).classList.add("active");
+                render();
+            });
+        }
+
+        document.getElementById("btn-refresh").addEventListener("click", loadData);
+
+        loadData();
+        setInterval(loadData, 60000);
+    </script>
+</body>
+
+</html>
